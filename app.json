@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Futur Génie",
+    "slug": "futur-genie-mobile",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "sdkVersion": "54.0.0",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.futurgenie.mobile",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "associatedDomains": [
+        "applinks:app.votredomaine"
+      ]
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.futurgenie.mobile"
+    },
+    "web": {},
+    "scheme": "futurgenie",
+    "linking": {
+      "prefixes": [
+        "futurgenie://",
+        "https://app.votredomaine"
+      ],
+      "config": {
+        "screens": {
+          "Auth": {
+            "screens": {
+              "InviteEntry": "invite"
+            }
+          }
+        }
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      "expo-dev-client"
+    ],
+    "extra": {
+      "EXPO_PUBLIC_SUPABASE_URL": "https://kytanovmeikekkldcbif.supabase.co",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt5dGFub3ZtZWlrZWtrbGRjYmlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYwNjUyNzcsImV4cCI6MjA3MTY0MTI3N30._zmx_mbn_4O1EyksPrehaql1_A5XY64Q9v1ErHaaAW8",
+      "eas": {
+        "projectId": "e1949205-46da-4987-948d-11ab3798da94"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e1949205-46da-4987-948d-11ab3798da94"
+    },
+    "owner": "rafik-kellou"
+  }
+}
